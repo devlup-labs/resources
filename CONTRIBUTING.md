@@ -36,7 +36,8 @@ system-design/
 
 1. Create a lowercase folder (e.g., `data-engineering/`) with a `README.md`.
 2. Inside that `README.md`, add a title, a back-link to `../README.md`, and your first resource.
-3. Add the new category (`./data-engineering/README.md`) and a short summary to the root `README.md`.
+3. The website lists new categories under **Learn** using the first `# Title`. For a directory of tools, channels or other collections, put `<!-- category: Explore -->` above the title to list it under **Explore** instead.
+4. The website adds the category to its homepage automatically. Add a link such as `./data-engineering/README.md` with a short summary to the root README so GitHub readers can find it too.
 
 ## 5. Submit a pull request
 

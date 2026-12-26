@@ -1,0 +1,35 @@
+site_name: Devlup Labs Resources
+docs_dir: site-assets
+hooks:
+  - site-assets/pages.py
+theme:
+  name: material
+  features:
+    - navigation.top
+    - search.highlight
+    - search.suggest
+plugins:
+  - search
+extra_javascript:
+  - videos.js
+extra_css:
+  - videos.css
+nav:
+  - Home: index.md
+  - Learn:
+      - Learning platforms: learning-platforms/index.md
+      - Git and GitHub: git-github/index.md
+      - Web development: web-development/index.md
+      - Mobile development: mobile-development/index.md
+      - DevOps and virtualization: devops/index.md
+      - System design: system-design/index.md
+      - Blockchain and Web3: blockchain-web3/index.md
+      - Cybersecurity: cybersecurity/index.md
+      - AI and ML: ai-ml/index.md
+  - Explore:
+      - YouTube channels: youtube-channels/index.md
+      - Engineering blogs: engineering-blogs/index.md
+      - Case studies: case-studies/index.md
+      - Tools: tools/index.md
+      - Templates: templates/index.md
+  - Contributing: CONTRIBUTING.md

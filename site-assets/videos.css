@@ -1,0 +1,22 @@
+.md-typeset .video-preview {
+  display: grid;
+  place-items: center;
+  width: min(100%, 30rem);
+  aspect-ratio: 16 / 9;
+  margin: .75rem 0 1.5rem;
+  border: 0;
+  border-radius: .5rem;
+  overflow: hidden;
+  background: #192440;
+  color: white;
+}
+.md-typeset .video-preview.compact-playlist {
+  width: fit-content;
+  aspect-ratio: auto;
+  background: transparent;
+  border-radius: 2rem;
+}
+.video-preview img, .video-preview span { grid-area: 1 / 1; }
+.md-typeset .video-preview img { width: 100%; height: 100%; object-fit: cover; min-height: 0; }
+.video-preview span { padding: .5rem 1rem; background: #101828e6; border-radius: 2rem; }
+.video-preview:hover span, .video-preview:focus-visible span { background: #354cb5; }
