@@ -1,0 +1,7 @@
+# These pages returned 403 to GitHub Actions. Check them manually during review.
+exclude = [
+  '^https://medium\.com/loom-network/understanding-blockchain-fundamentals-part-1-byzantine-fault-tolerance-245f46fe8419$',
+  '^https://medium\.com/instagram-engineering/what-powers-instagram-hundreds-of-instances-dozens-of-technologies-adf2e22da2ad$',
+  '^https://www\.cloudflare\.com/learning/$',
+  '^https://netflixtechblog\.com/$',
+]

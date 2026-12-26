@@ -42,6 +42,6 @@
 
 - [GitHub Engineering](https://github.blog/engineering/) - Follow how GitHub builds and operates developer services.
 - [Modal](https://modal.com/blog?category=Engineering) - Study GPU scheduling and serverless infrastructure.
-- [Replit](https://blog.replit.com/category/eng) - Explore hosted development environments.
+- [Replit](https://replit.com/blog) - Explore hosted development environments.
 - [Cognition](https://cognition.ai/blog/1) - Read about building software engineering agents.
 - [Cursor](https://cursor.com/blog) - Follow research on AI-assisted programming and editor design.
